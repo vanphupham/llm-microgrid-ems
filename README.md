@@ -184,7 +184,3 @@ This work was presented as a poster. If you use the code, please cite:
   url    = {https://github.com/vanphupham/llm-microgrid-ems}
 }
 ```
-
-## License
-
-Code: [MIT](LICENSE). The measured data are not included.
